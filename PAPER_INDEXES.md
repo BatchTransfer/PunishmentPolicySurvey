@@ -153,7 +153,7 @@ This index provides a quick reference to all 107 papers included in our systemat
 
 Numbers follow `SurveyPapers.md`. Tags follow `CODEBOOK.md`.
 
-### Social Penalties (SP) - 6 new papers
+### Social Penalties (SP)
 
 | Paper | Punishment Type | Domain | Mechanism | Additional Tags |
 |-------|-----------------|--------|-----------|-----------------|
@@ -164,7 +164,7 @@ Numbers follow `SurveyPapers.md`. Tags follow `CODEBOOK.md`.
 | [132] Omar Hasan, Lionel Brunie, and Elisa Bertino. 2022. Privacy-Preserving Reputation Systems Based on Blockchain and Other Cryptographic Building Blocks: A Survey. ACM Comput. Surv. 55, 2 (January 2022), 1–37. https://doi.org/10.1145/3490236 | SP | Trust Systems | SP-Reputation | survey, privacy, anonymity, accountability |
 | [140] Maurice Shih, Michael Rosenberg, Hari Kailad, and Ian Miers. 2025. zk-promises: Anonymous Moderation, Reputation, and Blocking from Anonymous Credentials with Callbacks. In 34th USENIX Security Symposium, August 2025. | SP | Anonymous moderation | SP-Ban, Removal, SP-Reputation, SP-Blacklist | anonymous credentials, callbacks, asynchronous moderation |
 
-### Monetary Penalties (MP) - 15 new papers
+### Monetary Penalties (MP)
 
 | Paper | Punishment Type | Domain | Mechanism | Additional Tags |
 |-------|-----------------|--------|-----------|-----------------|
@@ -184,7 +184,7 @@ Numbers follow `SurveyPapers.md`. Tags follow `CODEBOOK.md`.
 | [144] Mingfei Zhang, Rujia Li, Xueqian Lu, and Sisi Duan. 2025. Available Attestation: Towards a Reorg-Resilient Solution for Ethereum Proof-of-Stake. In 34th USENIX Security Symposium, August 2025. https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-mingfei | MP | Consensus | MP-Slashing, MP-Forfeits | reorganization attacks, Ethereum PoS, protocol-level prevention |
 | [145] Zhejun Zhang, Justin Cho, and Francisco Marmolejo-Cossío. 2026. Collateral Architecture and Correlated Slashing in Liquid Restaking. https://doi.org/10.48550/arXiv.2611.31700 | MP | Consensus | MP-Slashing | liquid restaking, correlated risk, shared collateral, allocators |
 
-### Hybrid Penalties (HP) - 6 new papers
+### Hybrid Penalties (HP)
 
 | Paper | Punishment Type | Domain | Mechanism | Additional Tags |
 |-------|-----------------|--------|-----------|-----------------|
