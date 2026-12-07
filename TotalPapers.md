@@ -2357,10 +2357,6 @@ Web3 Punishment Policy Survey
 	keywords = {Double sign, attest, {MP}, {MP}-Financial costs, Penalty: Attack-resistant: punishment, Penalty: No punishment for failed double-spending, Policy, Policy: Fork resolving policy, Policy: reward distribution policy, Punishment, Punishment protocols: improve selfish mining, double spending resistance on user, Punishment protocols:punishment rules for suspected malicious, {TRADE}-{OFFS} : “Rewarding the Bad” vs. “Punishing the Good”, consensus},
 }
 
-@Comment{jabref-meta: databaseType:bibtex;}
-
-% ===== New additions: 29 papers added to the original 116 (total 145) =====
-
 @inproceedings{bar2025elastic,
   title={Elastic Restaking Networks: United we fall,(partially) divided we stand},
   author={Bar-Zur, Roi and Eyal, Ittay},
