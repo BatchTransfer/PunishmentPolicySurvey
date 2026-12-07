@@ -4,20 +4,12 @@ This index provides a quick reference to all 107 papers included in our systemat
 
 ## Paper Count Summary
 
-**Total Papers:** 116
-- **Social Penalties (SP):** 36 papers
-- **Monetary Punishments (MP):** 37 papers  
-- **Hybrid Punishments (HP):** 28 papers
+**Total Papers:** 145 
+- **Social Penalties (SP):** 42 papers
+- **Monetary Punishments (MP):** 52 papers
+- **Hybrid Punishments (HP):** 35 papers
 - **Other/Legal:** 14 papers
-
-### Updated Paper Count Summary (after new additions)
-
-**Total Papers:** 145 (116 above plus 29 new additions listed at the end of this file)
-- **Social Penalties (SP):** 42 papers (6 new)
-- **Monetary Punishments (MP):** 52 papers (15 new)
-- **Hybrid Punishments (HP):** 35 papers (6 new)
-- **Other/Legal:** 14 papers
-- **Background (no punishment type):** 2 papers (2 new)
+- **Background (no punishment type):** 2 papers
 
 ## Annotations Tables
 
@@ -157,7 +149,7 @@ This index provides a quick reference to all 107 papers included in our systemat
 | [13] Karen Yeung. 2019. Regulation by Blockchain: the Emerging Battle for Supremacy between the Code of Law and Code as Law. Modern Law Review 82, 2 (March 2019), 207–239. https://doi.org/10.1111/1468-2230.12399 | HP | Legal/Regulation | HP-Legal+Fines | regulation, code as law, enforcement |
 | [14] Karen Yeung and David Galindo. 2019. Why do Public Blockchains Need Formal and Effective Internal Governance Mechanisms? Eur. j. risk regul. 10, 2 (June 2019), 359–375. https://doi.org/10.1017/err.2019.42 | Other | Governance | SP-Other(Law enforcement) | governance mechanisms, law enforcement |
 
-## New Additions (29 papers, [117] to [145])
+
 
 Numbers follow `SurveyPapers.md`. Tags follow `CODEBOOK.md`.
 
