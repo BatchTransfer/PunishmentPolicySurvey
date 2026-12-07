@@ -233,7 +233,7 @@ ategies for Disrupting Cryptomarkets. Springer Nature Switzerland, Cham, 49–83
 
 ---
 
-**New additions:** 29 papers added to the 116 above, giving 145 papers in total ([117] to [145]).
+
 
 [117] Roi Bar-Zur and Ittay Eyal. 2025. Elastic Restaking Networks. In Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security, November 2025. ACM, 3476–3489. https://doi.org/10.1145/3719027.3765077
 
