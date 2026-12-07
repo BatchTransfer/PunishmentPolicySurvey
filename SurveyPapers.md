@@ -230,3 +230,65 @@ ategies for Disrupting Cryptomarkets. Springer Nature Switzerland, Cham, 49–83
 [115] Francesco Zola, Jon Ander Medina, and Raul Orduna. 2024. Assessing the Impact of Sanctions in the Crypto Ecosystem: Effective Measures or Ineffective Deterrents? Retrieved October 9, 2024 from http://arxiv.org/abs/2409.10031
 
 [116] Guy Zyskind, Avishay Yanai, and Alex Pentland. 2024. Unstoppable Wallets: Chain-assisted Threshold ECDSA and its Applications. In Proceedings of the 19th ACM Asia Conference on Computer and Communications Security, July 2024. ACM, Singapore Singapore, 1844–1860. https://doi.org/10.1145/3634737.3637657
+
+---
+
+**New additions:** 29 papers added to the 116 above, giving 145 papers in total ([117] to [145]).
+
+[117] Roi Bar-Zur and Ittay Eyal. 2025. Elastic Restaking Networks. In Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security, November 2025. ACM, 3476–3489. https://doi.org/10.1145/3719027.3765077
+
+[118] Carsten Baum, Bernardo David, and Rafael Dowsley. 2020. Insured MPC: Efficient Secure Computation with Financial Penalties. In Financial Cryptography and Data Security (LNCS 12059), 2020. Springer, 404–420. https://doi.org/10.1007/978-3-030-51280-4_22
+
+[119] Gary S. Becker. 1968. Crime and Punishment: An Economic Approach. Journal of Political Economy 76, 2 (March 1968), 169–217. https://doi.org/10.1086/259394
+
+[120] Emanuele Bellini, Youssef Iraqi, and Ernesto Damiani. 2020. Blockchain-Based Distributed Trust and Reputation Management Systems: A Survey. IEEE Access 8, (2020), 21127–21151. https://doi.org/10.1109/ACCESS.2020.2969820
+
+[121] Ben Berger, Edward W. Felten, Akaki Mamageishvili, and Benny Sudakov. 2025. Economic Censorship Games in Fraud Proofs. In Proceedings of the 26th ACM Conference on Economics and Computation, July 2025. ACM, 670–687. https://doi.org/10.1145/3736252.3742611
+
+[122] Vitalik Buterin and Virgil Griffith. 2019. Casper the Friendly Finality Gadget. https://doi.org/10.48550/arXiv.1710.09437
+
+[123] Xinmu Alexis Cao and Matthew Green. 2026. Analysis and Attacks on the Reputation System of Nym. Proceedings on Privacy Enhancing Technologies 2026, 2 (2026), 277–298.
+
+[124] Margarita Capretto, Martin Ceresa, Antonio Fernandez Anta, Pedro Moreno-Sanchez, and Cesar Sanchez. 2025. A Secure Sequencer and Data Availability Committee for Rollups. In Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security, November 2025. ACM, 2129–2143. https://doi.org/10.1145/3719027.3765187
+
+[125] Hao Chung and Chen-Da Liu-Zhang. 2026. Too Late to Slash: Coordinating a Risk-Free Equivocation Attack. https://doi.org/10.48550/arXiv.2609.30509
+
+[126] Haotian Deng, Mengxuan Liu, Chuan Zhang, Wei Huang, Licheng Wang, and Liehuang Zhu. 2025. ShadowBlock: Efficient Dynamic Anonymous Blocklisting and Its Cross-chain Application. https://doi.org/10.48550/arXiv.2512.19124
+
+[127] Naveen Durvasula and Tim Roughgarden. 2024. Robust Restaking Networks. Retrieved from http://arxiv.org/abs/2407.21785
+
+[128] Mark Esposito, Terence Tse, and Danny Goh. 2025. Decentralizing Governance: Exploring the Dynamics and Challenges of Digital Commons and DAOs. Frontiers in Blockchain (2025). https://doi.org/10.2139/ssrn.5048235
+
+[129] Rainer Feichtinger, Robin Fritsch, Lioba Heimbach, Yann Vonlanthen, and Roger Wattenhofer. 2024. SoK: Attacks on DAOs. https://doi.org/10.48550/arXiv.2406.15071
+
+[130] Xiaoqin Feng and Zixuan Cheng. 2026. When Truth is Unverifiable: A Reputation-Based Oracle with Provable Equilibrium and Incentive-Compatible Aggregation. In 2026 IEEE 46th International Conference on Distributed Computing Systems (ICDCS), June 2026. IEEE, 1037–1047. https://doi.org/10.1109/2575-8411.2026.00103
+
+[131] Sascha Hägele. Playing Strategic Games in The Open Network (TON): Analyzing the Robustness of Proof-of-Stake Slashing Incentives.
+
+[132] Omar Hasan, Lionel Brunie, and Elisa Bertino. 2022. Privacy-Preserving Reputation Systems Based on Blockchain and Other Cryptographic Building Blocks: A Survey. ACM Comput. Surv. 55, 2 (January 2022), 1–37. https://doi.org/10.1145/3490236
+
+[133] Mahimna Kelkar, Aadityan Ganesh, Aditi Partap, Joseph Bonneau, and S. Matthew Weinberg. 2025. Breaking Omertà: On Threshold Cryptography, Smart Collusion, and Whistleblowing. In Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security, November 2025. ACM, 3505–3519. https://doi.org/10.1145/3719027.3765087
+
+[134] Endong Liu, Mark Ryan, Liyi Zhou, and Pascal Berrang. 2026. Evasion Under Blockchain Sanctions. In Proceedings of the ACM Web Conference 2026, April 2026. ACM, 3507–3518. https://doi.org/10.1145/3774904.3792715
+
+[135] Marwa Mouallem, Lorenz Breidenbach, Ittay Eyal, and Ari Juels. 2026. Resilient Alerting Protocols for Blockchains. https://doi.org/10.48550/arXiv.2602.10892
+
+[136] Ulysse Pavloff, Yackolley Amoussou-Guenou, and Sara Tucci-Piergiovanni. 2024. Byzantine Attacks Exploiting Penalties in Ethereum PoS. https://doi.org/10.48550/arXiv.2404.16363
+
+[137] Mustafa Qazi. 2026. A Repeated-Game Framework for Incentives in Decentralized Infrastructure Protocols. https://doi.org/10.48550/arXiv.2608.12576
+
+[138] Muhammad Rashid, Imran Rasool, Nazir Ahmad Zafar, and Hamra Afzaal. 2025. Formal Verification of Rewards and Penalties Mechanism of FFG Attestations: Ethereum 2.0 Beacon Chain Case Study. IEEE Access 13, (2025), 112132–112161. https://doi.org/10.1109/ACCESS.2025.3582822
+
+[139] Peiyao Sheng, Gerui Wang, Kartik Nayak, Sreeram Kannan, and Pramod Viswanath. 2021. BFT Protocol Forensics. In Proceedings of the 2021 ACM SIGSAC Conference on Computer and Communications Security, November 2021. ACM, 1722–1743. https://doi.org/10.1145/3460120.3484566
+
+[140] Maurice Shih, Michael Rosenberg, Hari Kailad, and Ian Miers. 2025. zk-promises: Anonymous Moderation, Reputation, and Blocking from Anonymous Credentials with Callbacks. In 34th USENIX Security Symposium, August 2025.
+
+[141] Ertem Nusret Tas, David Tse, Fisher Yu, and Sreeram Kannan. 2022. Babylon: Reusing Bitcoin Mining to Enhance Proof-of-Stake Security. https://doi.org/10.48550/arXiv.2201.07946
+
+[142] Kenan Wood, Hammurabi Mendes, and Jonad Pulaj. 2024. Optimal Multilevel Slashing for Blockchains. https://doi.org/10.48550/arXiv.2405.08135
+
+[143] Di Wu, Yuman Bai, Shoupeng Ren, Xinyu Zhang, Yiyue Cao, Xuechao Wang, Wu Wen, and Jian Liu. 2026. Ordering Power is Sanctioning Power: Sanction Evasion-MEV and the Limits of On-Chain Enforcement. https://doi.org/10.48550/arXiv.2603.27739
+
+[144] Mingfei Zhang, Rujia Li, Xueqian Lu, and Sisi Duan. 2025. Available Attestation: Towards a Reorg-Resilient Solution for Ethereum Proof-of-Stake. In 34th USENIX Security Symposium, August 2025. https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-mingfei
+
+[145] Zhejun Zhang, Justin Cho, and Francisco Marmolejo-Cossío. 2026. Collateral Architecture and Correlated Slashing in Liquid Restaking. https://doi.org/10.48550/arXiv.2611.31700

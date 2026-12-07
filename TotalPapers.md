@@ -2359,3 +2359,238 @@ Web3 Punishment Policy Survey
 
 @Comment{jabref-meta: databaseType:bibtex;}
 
+% ===== New additions: 29 papers added to the original 116 (total 145) =====
+
+@inproceedings{bar2025elastic,
+  title={Elastic Restaking Networks: United we fall,(partially) divided we stand},
+  author={Bar-Zur, Roi and Eyal, Ittay},
+  booktitle={Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security},
+  pages={3476--3489},
+  year={2025}
+}
+
+@inproceedings{baum2020insured,
+  title={Insured MPC: Efficient secure computation with financial penalties},
+  author={Baum, Carsten and David, Bernardo and Dowsley, Rafael},
+  booktitle={International Conference on Financial Cryptography and Data Security},
+  pages={404--420},
+  year={2020},
+  organization={Springer}
+}
+
+@article{becker1968crime,
+  title={Crime and punishment: An economic approach},
+  author={Becker, Gary S},
+  journal={Journal of political economy},
+  volume={76},
+  number={2},
+  pages={169--217},
+  year={1968},
+  publisher={The University of Chicago Press}
+}
+
+@article{bellini2020blockchain,
+  title={Blockchain-based distributed trust and reputation management systems: A survey},
+  author={Bellini, Emanuele and Iraqi, Youssef and Damiani, Ernesto},
+  journal={Ieee Access},
+  volume={8},
+  pages={21127--21151},
+  year={2020},
+  publisher={IEEE}
+}
+
+@inproceedings{berger2025economic,
+  title={Economic censorship games in fraud proofs},
+  author={Berger, Ben and Felten, Edward W and Mamageishvili, Akaki and Sudakov, Benny},
+  booktitle={Proceedings of the 26th ACM Conference on Economics and Computation},
+  pages={670--687},
+  year={2025}
+}
+
+@article{buterin2017casper,
+  title={Casper the friendly finality gadget},
+  author={Buterin, Vitalik and Griffith, Virgil},
+  journal={arXiv preprint arXiv:1710.09437},
+  year={2017}
+}
+
+@article{cao2026analysis,
+  title={Analysis and Attacks on the Reputation System of Nym},
+  author={Cao, Xinmu Alexis and Green, Matthew},
+  journal={Proceedings on Privacy Enhancing Technologies},
+  year={2026}
+}
+
+@inproceedings{capretto2025secure,
+  title={A secure sequencer and data availability committee for rollups},
+  author={Capretto, Margarita and Ceresa, Mart{\'\i}n and Fern{\'a}ndez Anta, Antonio and Moreno-Sanchez, Pedro and S{\'a}nchez, C{\'e}sar},
+  booktitle={Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security},
+  pages={2129--2143},
+  year={2025}
+}
+
+@article{chung2026too,
+  title={Too Late to Slash: Coordinating a Risk-Free Equivocation Attack},
+  author={Chung, Hao and Liu-Zhang, Chen-Da},
+  journal={arXiv preprint arXiv:2609.30509},
+  year={2026}
+}
+
+@article{deng2026shadowblock,
+  title={Shadowblock: Efficient dynamic anonymous blocklisting and its cross-chain application},
+  author={Deng, Haotian and Liu, Mengxuan and Zhang, Chuan and Huang, Wei and Wang, Licheng and Zhu, Liehuang},
+  journal={IEEE Transactions on Network Science and Engineering},
+  year={2026},
+  publisher={IEEE}
+}
+
+@article{durvasula2024robust,
+  title={Robust restaking networks},
+  author={Durvasula, Naveen and Roughgarden, Tim},
+  journal={arXiv preprint arXiv:2407.21785},
+  year={2024}
+}
+
+@article{esposito2025decentralizing,
+  title={Decentralizing governance: exploring the dynamics and challenges of digital commons and DAOs},
+  author={Esposito, Mark and Tse, Terence and Goh, Danny},
+  journal={Frontiers in Blockchain},
+  volume={8},
+  pages={1538227},
+  year={2025},
+  publisher={Frontiers Media SA}
+}
+
+@article{feichtinger2024sok,
+  title={Sok: Attacks on daos},
+  author={Feichtinger, Rainer and Fritsch, Robin and Heimbach, Lioba and Vonlanthen, Yann and Wattenhofer, Roger},
+  journal={arXiv preprint arXiv:2406.15071},
+  year={2024}
+}
+
+@inproceedings{feng2026truth,
+  title={When Truth is Unverifiable: A Reputation-Based Oracle with Provable Equilibrium and Incentive-Compatible Aggregation},
+  author={Feng, Xiaoqin and Cheng, Zixuan},
+  booktitle={2026 IEEE 46th International Conference on Distributed Computing Systems (ICDCS)},
+  pages={1037--1047},
+  year={2026},
+  organization={IEEE}
+}
+
+@article{hagele2026playing,
+  title={Playing Strategic Games in The Open Network (TON): Analyzing the Robustness of Proof-of-Stake Slashing Incentives},
+  author={H{\"a}gele, Sascha},
+  year={2026}
+}
+
+@article{hasan2022privacy,
+  title={Privacy-preserving reputation systems based on blockchain and other cryptographic building blocks: A survey},
+  author={Hasan, Omar and Brunie, Lionel and Bertino, Elisa},
+  journal={ACM Computing Surveys (CSUR)},
+  volume={55},
+  number={2},
+  pages={1--37},
+  year={2022},
+  publisher={ACM, New York, NY}
+}
+
+@inproceedings{kelkar2025breaking,
+  title={Breaking omert{\`a}: On threshold cryptography, smart collusion, and whistleblowing},
+  author={Kelkar, Mahimna and Ganesh, Aadityan and Partap, Aditi and Bonneau, Joseph and Weinberg, S Matthew},
+  booktitle={Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security},
+  pages={3505--3519},
+  year={2025}
+}
+
+@inproceedings{liu2026evasion,
+  title={Evasion under blockchain sanctions},
+  author={Liu, Endong and Ryan, Mark and Zhou, Liyi and Berrang, Pascal},
+  booktitle={Proceedings of the ACM Web Conference 2026},
+  pages={3507--3518},
+  year={2026}
+}
+
+@article{mouallem2026resilient,
+  title={Resilient alerting protocols for blockchains},
+  author={Mouallem, Marwa and Breidenbach, Lorenz and Eyal, Ittay and Juels, Ari},
+  journal={arXiv preprint arXiv:2602.10892},
+  year={2026}
+}
+
+@inproceedings{pavloff2024byzantine,
+  title={Byzantine attacks exploiting penalties in Ethereum PoS},
+  author={Pavloff, Ulysse and Amoussou-Guenou, Yackolley and Tucci-Piergiovanni, Sara},
+  booktitle={2024 54th Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)},
+  pages={53--65},
+  year={2024},
+  organization={IEEE}
+}
+
+@article{qazi2026repeated,
+  title={A Repeated-Game Framework for Incentives in Decentralized Infrastructure Protocols},
+  author={Qazi, Mustafa},
+  journal={arXiv preprint arXiv:2608.12576},
+  year={2026}
+}
+
+@article{rashid2025formal,
+  title={Formal verification of rewards and penalties mechanism of ffg attestations: Ethereum 2.0 beacon chain case study},
+  author={Rashid, Muhammad and Rasool, Imran and Zafar, Nazir Ahmad and Afzaal, Hamra},
+  journal={IEEE Access},
+  volume={13},
+  pages={112132--112161},
+  year={2025},
+  publisher={IEEE}
+}
+
+@inproceedings{sheng2021bft,
+  title={BFT protocol forensics},
+  author={Sheng, Peiyao and Wang, Gerui and Nayak, Kartik and Kannan, Sreeram and Viswanath, Pramod},
+  booktitle={Proceedings of the 2021 ACM SIGSAC conference on computer and communications security},
+  pages={1722--1743},
+  year={2021}
+}
+
+@inproceedings{shih2025zk,
+  title={Zk-promises: Anonymous moderation, reputation, and blocking from anonymous credentials with callbacks},
+  author={Shih, Maurice and Rosenberg, Michael and Kailad, Hari and Miers, Ian},
+  booktitle={34th USENIX Security Symposium (USENIX Security 25)},
+  pages={4995--5014},
+  year={2025}
+}
+
+@article{tas2022babylon,
+  title={Babylon: Reusing bitcoin mining to enhance proof-of-stake security},
+  author={Tas, Ertem Nusret and Tse, David and Yu, Fisher and Kannan, Sreeram},
+  journal={arXiv preprint arXiv:2201.07946},
+  year={2022}
+}
+
+@article{wood2024optimal,
+  title={Optimal Multilevel Slashing for Blockchains},
+  author={Wood, Kenan and Mendes, Hammurabi and Pulaj, Jonad},
+  journal={arXiv preprint arXiv:2405.08135},
+  year={2024}
+}
+
+@article{wu2026ordering,
+  title={Ordering Power is Sanctioning Power: Sanction Evasion-MEV and the Limits of On-Chain Enforcement},
+  author={Wu, Di and Bai, Yuman and Ren, Shoupeng and Zhang, Xinyu and Cao, Yiyue and Wang, Xuechao and Wen, Wu and Liu, Jian},
+  journal={arXiv preprint arXiv:2603.27739},
+  year={2026}
+}
+
+@inproceedings{zhang2025available,
+  title={Available Attestation: Towards a $\{$Reorg-Resilient$\}$ Solution for Ethereum $\{$Proof-of-Stake$\}$},
+  author={Zhang, Mingfei and Li, Rujia and Lu, Xueqian and Duan, Sisi},
+  booktitle={34th USENIX Security Symposium (USENIX Security 25)},
+  pages={1263--1280},
+  year={2025}
+}
+
+@article{zhang2026collateral,
+  title={Collateral Architecture and Correlated Slashing in Liquid Restaking},
+  author={Zhang, Zhejun and Cho, Justin and Marmolejo-Coss{\'\i}o, Francisco},
+  journal={arXiv preprint arXiv:2611.31700},
+  year={2026}
+}
